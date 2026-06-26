@@ -20,8 +20,6 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: 'Georgia', serif; background: var(--bg); color: var(--text); min-height: 100vh; }
-
-    /* ── HEADER ── */
     header {
       background: var(--green);
       color: #fff;
@@ -49,11 +47,7 @@
     }
     #refresh-btn:hover, #settings-btn:hover { background: rgba(255,255,255,0.25); }
     #countdown { font-size: 0.72rem; color: rgba(255,255,255,0.65); font-family: sans-serif; white-space: nowrap; }
-
-    /* ── MAIN ── */
     main { max-width: 960px; margin: 0 auto; padding: 28px 16px 60px; }
-
-    /* ── STATUS BAR ── */
     #status-bar {
       display: flex; align-items: center; gap: 8px;
       font-size: 0.78rem; font-family: sans-serif; color: var(--muted);
@@ -63,12 +57,7 @@
     .dot.live { background: #22c55e; animation: pulse 1.5s infinite; }
     .dot.error { background: #ef4444; }
     @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
-
-    /* ── EMPTY STATE ── */
-    #empty-state {
-      text-align: center; padding: 60px 20px;
-      display: none;
-    }
+    #empty-state { text-align: center; padding: 60px 20px; display: none; }
     #empty-state .icon { font-size: 3rem; margin-bottom: 12px; }
     #empty-state h2 { font-size: 1.3rem; color: var(--green); margin-bottom: 8px; }
     #empty-state p { color: var(--muted); font-family: sans-serif; font-size: 0.9rem; line-height: 1.5; max-width: 400px; margin: 0 auto 20px; }
@@ -76,8 +65,6 @@
       background: var(--green); color: #fff; border: none; border-radius: 8px;
       padding: 10px 22px; cursor: pointer; font-size: 0.9rem; font-family: sans-serif;
     }
-
-    /* ── SECTION TABS ── */
     .tab-bar {
       display: flex; gap: 4px; margin-bottom: 16px;
       border-bottom: 2px solid var(--border); padding-bottom: 0;
@@ -90,11 +77,6 @@
     }
     .tab-btn.active { color: var(--green); border-bottom-color: var(--green); font-weight: 600; }
     .tab-btn:hover:not(.active) { color: var(--text); }
-
-    /* ── LEADERBOARD TABLE ── */
-    .section { display: none; }
-    .section.active { display: block; }
-
     .lb-table { width: 100%; border-collapse: collapse; font-family: sans-serif; }
     .lb-table th {
       text-align: left; padding: 9px 12px;
@@ -109,25 +91,16 @@
     }
     .lb-table tr:last-child td { border-bottom: none; }
     .lb-table tr:hover td { background: #f9f6ef; }
-
     .rank-cell { color: var(--muted); font-size: 0.8rem; width: 36px; }
     .rank-cell.top3 { color: var(--gold); font-weight: bold; font-size: 0.95rem; }
-
     .name-cell { font-weight: 600; }
     .name-link { color: var(--green); text-decoration: none; }
     .name-link:hover { text-decoration: underline; }
-
-    .score-pill {
-      display: inline-block; padding: 2px 8px; border-radius: 12px;
-      font-size: 0.82rem; font-weight: 600;
-    }
+    .score-pill { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 0.82rem; font-weight: 600; }
     .pill-atp { background: #e8f4ee; color: var(--atp); }
     .pill-wta { background: #f3e8f4; color: var(--wta); }
     .pill-combined { background: #fff3dc; color: #7a5a00; }
-
     .no-data-row td { color: var(--muted); font-style: italic; text-align: center; padding: 28px; }
-
-    /* ── CARD WRAPPER ── */
     .card {
       background: var(--card); border: 1px solid var(--border);
       border-radius: 12px; overflow: hidden; margin-bottom: 24px;
@@ -139,8 +112,6 @@
     }
     .card-title { font-size: 1rem; font-weight: bold; color: var(--green); }
     .card-sub { font-size: 0.75rem; font-family: sans-serif; color: var(--muted); margin-top: 2px; }
-
-    /* ── SCORING RULES ── */
     .rules-grid {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
       gap: 10px; padding: 16px;
@@ -157,8 +128,6 @@
       background: #fff8e6; border: 1px solid #e8d89a; border-radius: 6px;
       padding: 5px 10px; font-size: 0.78rem; font-family: sans-serif; color: #7a5a00;
     }
-
-    /* ── SETTINGS MODAL ── */
     #modal-overlay {
       display: none; position: fixed; inset: 0;
       background: rgba(0,0,0,0.45); z-index: 100;
@@ -180,8 +149,7 @@
     .input-row { display: flex; gap: 8px; margin-bottom: 14px; }
     #username-input {
       flex: 1; border: 1px solid var(--border); border-radius: 7px;
-      padding: 8px 12px; font-size: 0.9rem; font-family: sans-serif;
-      outline: none;
+      padding: 8px 12px; font-size: 0.9rem; font-family: sans-serif; outline: none;
     }
     #username-input:focus { border-color: var(--green); }
     #add-btn {
@@ -203,16 +171,12 @@
     #copy-btn { background: var(--bg); border: 1px solid var(--border); color: var(--text); }
     #save-btn { background: var(--green); color: #fff; font-weight: 600; }
     .modal-hint { font-size: 0.73rem; font-family: sans-serif; color: var(--muted); width: 100%; text-align: center; }
-
-    /* ── LOADING ── */
     .spinner {
       display: inline-block; width: 18px; height: 18px; border: 2px solid #ccc;
       border-top-color: var(--green); border-radius: 50%; animation: spin 0.7s linear infinite;
       vertical-align: middle; margin-right: 6px;
     }
     @keyframes spin { to { transform: rotate(360deg); } }
-
-    /* ── RESPONSIVE ── */
     @media (max-width: 580px) {
       header { height: auto; padding: 12px 14px; flex-wrap: wrap; }
       .logo h1 { font-size: 1rem; }
@@ -222,8 +186,6 @@
   </style>
 </head>
 <body>
-
-<!-- HEADER -->
 <header>
   <div class="logo">
     <div class="logo-badge">🎾</div>
@@ -238,30 +200,23 @@
     <button id="settings-btn" onclick="openModal()">⚙ Group</button>
   </div>
 </header>
-
-<!-- MAIN -->
 <main>
   <div id="status-bar">
     <div class="dot" id="status-dot"></div>
     <span id="status-text">Loading…</span>
   </div>
-
-  <!-- EMPTY STATE -->
   <div id="empty-state">
     <div class="icon">👥</div>
     <h2>Set up your group</h2>
     <p>Add your friends' served.bracket.tennis usernames to start tracking scores. Share the link and everyone will see the same dashboard.</p>
     <button id="empty-open-settings" onclick="openModal()">Add Group Members</button>
   </div>
-
-  <!-- LEADERBOARD -->
   <div id="leaderboard-section" style="display:none">
     <div class="tab-bar">
       <button class="tab-btn active" onclick="switchTab('combined')">Combined</button>
       <button class="tab-btn" onclick="switchTab('atp')">ATP (Men's)</button>
       <button class="tab-btn" onclick="switchTab('wta')">WTA (Women's)</button>
     </div>
-
     <div class="card">
       <div class="card-header">
         <div>
@@ -283,8 +238,6 @@
         <tbody id="lb-body"></tbody>
       </table>
     </div>
-
-    <!-- SCORING RULES -->
     <div class="card">
       <div class="card-header">
         <div>
@@ -293,41 +246,13 @@
         </div>
       </div>
       <div class="rules-grid">
-        <div class="rule-item">
-          <div class="rule-round">Round 1</div>
-          <div class="rule-pts">10</div>
-          <div class="rule-note">pts / correct pick</div>
-        </div>
-        <div class="rule-item">
-          <div class="rule-round">Round 2</div>
-          <div class="rule-pts">20</div>
-          <div class="rule-note">pts / correct pick</div>
-        </div>
-        <div class="rule-item">
-          <div class="rule-round">Round 3</div>
-          <div class="rule-pts">30</div>
-          <div class="rule-note">pts / correct pick</div>
-        </div>
-        <div class="rule-item">
-          <div class="rule-round">Round 4</div>
-          <div class="rule-pts">40</div>
-          <div class="rule-note">pts / correct pick</div>
-        </div>
-        <div class="rule-item">
-          <div class="rule-round">Quarterfinals</div>
-          <div class="rule-pts">60</div>
-          <div class="rule-note">pts / correct pick</div>
-        </div>
-        <div class="rule-item">
-          <div class="rule-round">Semifinals</div>
-          <div class="rule-pts">80</div>
-          <div class="rule-note">pts / correct pick</div>
-        </div>
-        <div class="rule-item">
-          <div class="rule-round">Final</div>
-          <div class="rule-pts">100</div>
-          <div class="rule-note">pts for champion pick</div>
-        </div>
+        <div class="rule-item"><div class="rule-round">Round 1</div><div class="rule-pts">10</div><div class="rule-note">pts / correct pick</div></div>
+        <div class="rule-item"><div class="rule-round">Round 2</div><div class="rule-pts">20</div><div class="rule-note">pts / correct pick</div></div>
+        <div class="rule-item"><div class="rule-round">Round 3</div><div class="rule-pts">30</div><div class="rule-note">pts / correct pick</div></div>
+        <div class="rule-item"><div class="rule-round">Round 4</div><div class="rule-pts">40</div><div class="rule-note">pts / correct pick</div></div>
+        <div class="rule-item"><div class="rule-round">Quarterfinals</div><div class="rule-pts">60</div><div class="rule-note">pts / correct pick</div></div>
+        <div class="rule-item"><div class="rule-round">Semifinals</div><div class="rule-pts">80</div><div class="rule-note">pts / correct pick</div></div>
+        <div class="rule-item"><div class="rule-round">Final</div><div class="rule-pts">100</div><div class="rule-note">pts for champion pick</div></div>
       </div>
       <div class="rules-bonuses">
         <div class="bonus-tag">🏆 Unseeded upset = double points</div>
@@ -337,8 +262,6 @@
     </div>
   </div>
 </main>
-
-<!-- SETTINGS MODAL -->
 <div id="modal-overlay" onclick="closeModalOutside(event)">
   <div id="modal">
     <div class="modal-header">
@@ -348,8 +271,7 @@
     <div class="modal-body">
       <label>Add a served.bracket.tennis username</label>
       <div class="input-row">
-        <input id="username-input" type="text" placeholder="e.g. jackthesnack21"
-          onkeydown="if(event.key==='Enter') addMember()" />
+        <input id="username-input" type="text" placeholder="e.g. jackthesnack21" onkeydown="if(event.key==='Enter') addMember()" />
         <button id="add-btn" onclick="addMember()">Add</button>
       </div>
       <label>Group members (<span id="member-count">0</span>)</label>
@@ -362,37 +284,29 @@
     </div>
   </div>
 </div>
-
 <script>
-  // ── STATE ──────────────────────────────────────────────────────────────────
   const TOURNAMENT_SLUG = 'wimbledon-2026';
-  const PROXY = 'https://api.allorigins.win/get?url=';
+  const PROXIES = [
+    url => `https://corsproxy.io/?${encodeURIComponent(url)}`,
+    url => `https://api.allorigins.win/get?url=${encodeURIComponent(url)}`,
+    url => `https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(url)}`,
+  ];
   const LEADERBOARD_URL = `https://served.bracket.tennis/tournaments/${TOURNAMENT_SLUG}/leaderboard`;
-  const REFRESH_INTERVAL = 5 * 60 * 1000; // 5 minutes
+  const REFRESH_INTERVAL = 5 * 60 * 1000;
+  let members = [], scores = {}, currentTab = 'combined';
+  let refreshTimer = null, countdownTimer = null, nextRefresh = null;
 
-  let members = [];          // string[] — usernames
-  let scores  = {};          // { username: { atp, wta, combined, rank_combined } }
-  let currentTab = 'combined';
-  let refreshTimer = null;
-  let countdownTimer = null;
-  let nextRefresh = null;
-
-  // ── INIT ───────────────────────────────────────────────────────────────────
   function init() {
     members = loadMembers();
     renderMembersList();
-    if (members.length === 0) {
-      showEmpty();
-    } else {
+    if (members.length === 0) { showEmpty(); } else {
       document.getElementById('leaderboard-section').style.display = 'block';
       fetchScores();
     }
     startCountdown();
   }
 
-  // ── MEMBER STORAGE ─────────────────────────────────────────────────────────
   function loadMembers() {
-    // Priority: URL hash > localStorage
     const hash = location.hash.slice(1);
     if (hash) {
       try {
@@ -403,283 +317,139 @@
         }
       } catch(e) {}
     }
-    try {
-      return JSON.parse(localStorage.getItem('wim_members') || '[]');
-    } catch(e) { return []; }
+    try { return JSON.parse(localStorage.getItem('wim_members') || '[]'); } catch(e) { return []; }
   }
 
   function saveMembers() {
     localStorage.setItem('wim_members', JSON.stringify(members));
-    const encoded = btoa(JSON.stringify(members));
-    history.replaceState(null, '', '#' + encoded);
+    history.replaceState(null, '', '#' + btoa(JSON.stringify(members)));
   }
 
   function getShareLink() {
-    const encoded = btoa(JSON.stringify(members));
-    return location.origin + location.pathname + '#' + encoded;
+    return location.origin + location.pathname + '#' + btoa(JSON.stringify(members));
   }
 
-  // ── FETCH SCORES ───────────────────────────────────────────────────────────
   async function fetchScores() {
     if (members.length === 0) return;
     setStatus('loading');
     document.getElementById('loading-indicator').style.display = 'block';
-
-    try {
-      const encodedUrl = encodeURIComponent(LEADERBOARD_URL);
-      const res = await fetch(PROXY + encodedUrl);
-      if (!res.ok) throw new Error('Proxy error ' + res.status);
-      const json = await res.json();
-      const html = json.contents;
-      parseScores(html);
-      setStatus('live');
-    } catch(err) {
-      console.error(err);
-      setStatus('error', 'Could not fetch scores — ' + err.message);
+    let lastErr = null;
+    for (const proxyFn of PROXIES) {
+      try {
+        const res = await fetch(proxyFn(LEADERBOARD_URL));
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const text = await res.text();
+        let html;
+        try { html = JSON.parse(text).contents; } catch(e) { html = text; }
+        if (!html || html.length < 100) throw new Error('Empty response');
+        parseScores(html);
+        setStatus('live');
+        document.getElementById('loading-indicator').style.display = 'none';
+        scheduleRefresh();
+        return;
+      } catch(err) { lastErr = err; }
     }
-
+    setStatus('error', 'Could not fetch scores — ' + lastErr.message);
     document.getElementById('loading-indicator').style.display = 'none';
     scheduleRefresh();
   }
 
   function parseScores(html) {
-    const parser = new DOMParser();
-    const doc = parser.parseFromString(html, 'text/html');
-
+    const doc = new DOMParser().parseFromString(html, 'text/html');
     const newScores = {};
-    members.forEach(m => {
-      newScores[m] = { atp: null, wta: null, combined: null };
-    });
-
-    // Strategy 1: look for text patterns like "username: 1320 + 1510 = 2830"
+    members.forEach(m => { newScores[m] = { atp: null, wta: null, combined: null }; });
     const bodyText = doc.body ? doc.body.innerText : html;
     members.forEach(username => {
-      // Combined pattern: "username: NNN + NNN = NNN"
-      const combinedRe = new RegExp(
-        escapeRe(username) + '[:\\s]+([\\d,]+)\\s*\\+\\s*([\\d,]+)\\s*=\\s*([\\d,]+)', 'i'
-      );
-      const cm = bodyText.match(combinedRe);
+      const cm = bodyText.match(new RegExp(escapeRe(username) + '[:\\s]+([\\d,]+)\\s*\\+\\s*([\\d,]+)\\s*=\\s*([\\d,]+)', 'i'));
       if (cm) {
-        newScores[username].atp      = parseInt(cm[1].replace(/,/g,''));
-        newScores[username].wta      = parseInt(cm[2].replace(/,/g,''));
+        newScores[username].atp = parseInt(cm[1].replace(/,/g,''));
+        newScores[username].wta = parseInt(cm[2].replace(/,/g,''));
         newScores[username].combined = parseInt(cm[3].replace(/,/g,''));
       }
     });
-
-    // Strategy 2: walk all <a> tags that link to bracket pages
-    // href pattern: /tournaments/wimbledon-2026/[atp|wta|combined]/brackets/USERNAME
-    const links = doc.querySelectorAll('a[href*="/brackets/"]');
-    links.forEach(a => {
-      const href = a.getAttribute('href') || '';
-      const m = href.match(/\/(atp|wta|combined)\/brackets\/(.+)$/i);
+    doc.querySelectorAll('a[href*="/brackets/"]').forEach(a => {
+      const m = (a.getAttribute('href')||'').match(/\/(atp|wta|combined)\/brackets\/(.+)$/i);
       if (!m) return;
-      const section = m[1].toLowerCase();
-      const username = decodeURIComponent(m[2]);
-
-      // Find the score — look in sibling / parent text nodes
+      const section = m[1].toLowerCase(), username = decodeURIComponent(m[2]);
       const row = a.closest('tr') || a.parentElement;
       if (!row) return;
-      const cells = row.querySelectorAll('td');
-      const scoreText = row.innerText || '';
-      const scoreMatch = scoreText.match(/(\d[\d,]*)\s*(?:pts?|points?)?/i);
-      if (!scoreMatch) return;
-      const pts = parseInt(scoreMatch[1].replace(/,/g,''));
-
-      // Match to our members (case-insensitive)
+      const sm = (row.innerText||'').match(/(\d[\d,]*)/);
+      if (!sm) return;
+      const pts = parseInt(sm[1].replace(/,/g,''));
       const member = members.find(u => u.toLowerCase() === username.toLowerCase());
       if (!member) return;
-
-      if (section === 'atp')      newScores[member].atp      = pts;
-      else if (section === 'wta') newScores[member].wta      = pts;
+      if (section === 'atp') newScores[member].atp = pts;
+      else if (section === 'wta') newScores[member].wta = pts;
       else if (section === 'combined') newScores[member].combined = pts;
     });
-
-    // Derive combined from atp+wta if not found
     members.forEach(u => {
-      if (newScores[u].combined === null && newScores[u].atp !== null && newScores[u].wta !== null) {
+      if (newScores[u].combined === null && newScores[u].atp !== null && newScores[u].wta !== null)
         newScores[u].combined = newScores[u].atp + newScores[u].wta;
-      }
     });
-
     scores = newScores;
     renderLeaderboard();
   }
 
-  // ── RENDER ─────────────────────────────────────────────────────────────────
   function renderLeaderboard() {
-    const tab = currentTab;
-    const sorted = [...members].sort((a, b) => {
-      const va = getScore(a, tab) ?? -1;
-      const vb = getScore(b, tab) ?? -1;
-      return vb - va;
-    });
-
+    const sorted = [...members].sort((a,b) => (getScore(b,currentTab)??-1) - (getScore(a,currentTab)??-1));
     const tbody = document.getElementById('lb-body');
     tbody.innerHTML = '';
-
-    if (sorted.length === 0) {
-      tbody.innerHTML = '<tr class="no-data-row"><td colspan="5">No members added yet.</td></tr>';
-      return;
-    }
-
-    // Check if any scores loaded
+    if (!sorted.length) { tbody.innerHTML = '<tr class="no-data-row"><td colspan="5">No members added yet.</td></tr>'; return; }
     const hasAny = sorted.some(u => scores[u]?.combined !== null || scores[u]?.atp !== null);
-    if (!hasAny) {
-      tbody.innerHTML = `<tr class="no-data-row"><td colspan="5">
-        Scores not yet available — the Wimbledon 2026 draw opens June 26.<br>
-        Make sure usernames match exactly what's shown on served.bracket.tennis.
-      </td></tr>`;
-      return;
-    }
-
+    if (!hasAny) { tbody.innerHTML = '<tr class="no-data-row"><td colspan="5">Scores not yet available. Make sure usernames match exactly what\'s shown on served.bracket.tennis.</td></tr>'; return; }
     sorted.forEach((username, i) => {
-      const rank = i + 1;
-      const atp  = scores[username]?.atp;
-      const wta  = scores[username]?.wta;
-      const comb = scores[username]?.combined ?? (atp != null && wta != null ? atp + wta : null);
-      const bracketUrl = `https://served.bracket.tennis/tournaments/${TOURNAMENT_SLUG}/combined/brackets/${encodeURIComponent(username)}`;
-
+      const rank = i+1, atp = scores[username]?.atp, wta = scores[username]?.wta;
+      const comb = scores[username]?.combined ?? (atp!=null&&wta!=null?atp+wta:null);
+      const url = `https://served.bracket.tennis/tournaments/${TOURNAMENT_SLUG}/combined/brackets/${encodeURIComponent(username)}`;
       const tr = document.createElement('tr');
-      tr.innerHTML = `
-        <td class="rank-cell ${rank<=3?'top3':''}">${rankSymbol(rank)}</td>
-        <td class="name-cell"><a class="name-link" href="${bracketUrl}" target="_blank" rel="noopener">${esc(username)}</a></td>
-        <td><span class="score-pill pill-atp">${atp != null ? atp.toLocaleString() : '–'}</span></td>
-        <td><span class="score-pill pill-wta">${wta != null ? wta.toLocaleString() : '–'}</span></td>
-        <td class="right"><span class="score-pill pill-combined">${comb != null ? comb.toLocaleString() : '–'}</span></td>
-      `;
+      tr.innerHTML = `<td class="rank-cell ${rank<=3?'top3':''}">${rankSymbol(rank)}</td><td class="name-cell"><a class="name-link" href="${url}" target="_blank">${esc(username)}</a></td><td><span class="score-pill pill-atp">${atp!=null?atp.toLocaleString():'–'}</span></td><td><span class="score-pill pill-wta">${wta!=null?wta.toLocaleString():'–'}</span></td><td class="right"><span class="score-pill pill-combined">${comb!=null?comb.toLocaleString():'–'}</span></td>`;
       tbody.appendChild(tr);
     });
   }
 
-  function getScore(username, tab) {
-    const s = scores[username];
-    if (!s) return null;
-    if (tab === 'atp') return s.atp;
-    if (tab === 'wta') return s.wta;
-    return s.combined ?? (s.atp != null && s.wta != null ? s.atp + s.wta : null);
-  }
+  function getScore(u,tab) { const s=scores[u]; if(!s)return null; if(tab==='atp')return s.atp; if(tab==='wta')return s.wta; return s.combined??(s.atp!=null&&s.wta!=null?s.atp+s.wta:null); }
 
   function switchTab(tab) {
     currentTab = tab;
-    document.querySelectorAll('.tab-btn').forEach((b, i) => {
-      const tabs = ['combined','atp','wta'];
-      b.classList.toggle('active', tabs[i] === tab);
-    });
-    const titles = { combined: ['Combined Standings','ATP + WTA scores'], atp: ["Men's Draw (ATP)",'Individual ATP scores'], wta: ["Women's Draw (WTA)",'Individual WTA scores'] };
-    document.getElementById('section-title').textContent = titles[tab][0];
-    document.getElementById('section-sub').textContent   = titles[tab][1];
+    document.querySelectorAll('.tab-btn').forEach((b,i)=>b.classList.toggle('active',['combined','atp','wta'][i]===tab));
+    const t={combined:['Combined Standings','ATP + WTA scores'],atp:["Men's Draw (ATP)",'Individual ATP scores'],wta:["Women's Draw (WTA)",'Individual WTA scores']};
+    document.getElementById('section-title').textContent=t[tab][0];
+    document.getElementById('section-sub').textContent=t[tab][1];
     renderLeaderboard();
   }
 
-  // ── STATUS ─────────────────────────────────────────────────────────────────
-  function setStatus(state, msg) {
-    const dot  = document.getElementById('status-dot');
-    const text = document.getElementById('status-text');
-    dot.className = 'dot ' + (state === 'live' ? 'live' : state === 'error' ? 'error' : '');
-    const now = new Date().toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
-    if (state === 'live')    text.textContent = `Live · last updated ${now}`;
-    else if (state === 'error') text.textContent = msg || 'Error fetching scores';
-    else text.textContent = 'Fetching scores…';
+  function setStatus(state,msg) {
+    document.getElementById('status-dot').className='dot '+(state==='live'?'live':state==='error'?'error':'');
+    const now=new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
+    document.getElementById('status-text').textContent=state==='live'?`Live · last updated ${now}`:state==='error'?msg||'Error':'Fetching scores…';
   }
 
-  function showEmpty() {
-    document.getElementById('empty-state').style.display = 'block';
-    document.getElementById('leaderboard-section').style.display = 'none';
-    document.getElementById('status-bar').style.display = 'none';
-  }
+  function showEmpty() { document.getElementById('empty-state').style.display='block'; document.getElementById('leaderboard-section').style.display='none'; document.getElementById('status-bar').style.display='none'; }
+  function hideEmpty() { document.getElementById('empty-state').style.display='none'; document.getElementById('leaderboard-section').style.display='block'; document.getElementById('status-bar').style.display='flex'; }
 
-  function hideEmpty() {
-    document.getElementById('empty-state').style.display = 'none';
-    document.getElementById('leaderboard-section').style.display = 'block';
-    document.getElementById('status-bar').style.display = 'flex';
-  }
+  function scheduleRefresh() { clearTimeout(refreshTimer); nextRefresh=Date.now()+REFRESH_INTERVAL; refreshTimer=setTimeout(fetchScores,REFRESH_INTERVAL); }
+  function startCountdown() { clearInterval(countdownTimer); countdownTimer=setInterval(()=>{ if(!nextRefresh)return; const s=Math.max(0,Math.round((nextRefresh-Date.now())/1000)); document.getElementById('countdown').textContent=s>0?`Refreshes in ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`:''}, 1000); }
 
-  // ── AUTO REFRESH ───────────────────────────────────────────────────────────
-  function scheduleRefresh() {
-    clearTimeout(refreshTimer);
-    nextRefresh = Date.now() + REFRESH_INTERVAL;
-    refreshTimer = setTimeout(fetchScores, REFRESH_INTERVAL);
-  }
-
-  function startCountdown() {
-    clearInterval(countdownTimer);
-    countdownTimer = setInterval(() => {
-      if (!nextRefresh) return;
-      const secs = Math.max(0, Math.round((nextRefresh - Date.now()) / 1000));
-      const m = Math.floor(secs / 60), s = secs % 60;
-      document.getElementById('countdown').textContent =
-        secs > 0 ? `Refreshes in ${m}:${String(s).padStart(2,'0')}` : '';
-    }, 1000);
-  }
-
-  // ── MODAL ──────────────────────────────────────────────────────────────────
   function openModal() { document.getElementById('modal-overlay').classList.add('open'); }
   function closeModal() { document.getElementById('modal-overlay').classList.remove('open'); }
-  function closeModalOutside(e) { if (e.target === document.getElementById('modal-overlay')) closeModal(); }
+  function closeModalOutside(e) { if(e.target===document.getElementById('modal-overlay'))closeModal(); }
 
-  function addMember() {
-    const input = document.getElementById('username-input');
-    const val = input.value.trim();
-    if (!val) return;
-    if (members.find(m => m.toLowerCase() === val.toLowerCase())) {
-      input.value = ''; return;
-    }
-    members.push(val);
-    input.value = '';
-    renderMembersList();
-  }
+  function addMember() { const input=document.getElementById('username-input'),val=input.value.trim(); if(!val||members.find(m=>m.toLowerCase()===val.toLowerCase()))return; members.push(val); input.value=''; renderMembersList(); }
+  function removeMember(idx) { members.splice(idx,1); renderMembersList(); }
+  function renderMembersList() { const ul=document.getElementById('members-list'); ul.innerHTML=''; document.getElementById('member-count').textContent=members.length; members.forEach((m,i)=>{ const li=document.createElement('li'); li.innerHTML=`<span>${esc(m)}</span><button class="remove-btn" onclick="removeMember(${i})">✕</button>`; ul.appendChild(li); }); }
 
-  function removeMember(idx) {
-    members.splice(idx, 1);
-    renderMembersList();
-  }
-
-  function renderMembersList() {
-    const ul = document.getElementById('members-list');
-    ul.innerHTML = '';
-    document.getElementById('member-count').textContent = members.length;
-    members.forEach((m, i) => {
-      const li = document.createElement('li');
-      li.innerHTML = `<span>${esc(m)}</span><button class="remove-btn" onclick="removeMember(${i})">✕</button>`;
-      ul.appendChild(li);
-    });
-  }
-
-  function saveAndClose() {
-    saveMembers();
-    closeModal();
-    if (members.length > 0) {
-      hideEmpty();
-      scores = {};
-      members.forEach(m => { scores[m] = { atp: null, wta: null, combined: null }; });
-      renderLeaderboard();
-      fetchScores();
-    } else {
-      showEmpty();
-    }
-  }
+  function saveAndClose() { saveMembers(); closeModal(); if(members.length>0){hideEmpty();scores={};members.forEach(m=>{scores[m]={atp:null,wta:null,combined:null};});renderLeaderboard();fetchScores();}else{showEmpty();} }
 
   async function copyShareLink() {
     saveMembers();
-    const link = getShareLink();
-    try {
-      await navigator.clipboard.writeText(link);
-      const btn = document.getElementById('copy-btn');
-      btn.textContent = '✓ Copied!';
-      setTimeout(() => btn.textContent = '🔗 Copy share link', 2000);
-    } catch(e) {
-      prompt('Copy this link:', link);
-    }
+    try { await navigator.clipboard.writeText(getShareLink()); const btn=document.getElementById('copy-btn'); btn.textContent='✓ Copied!'; setTimeout(()=>btn.textContent='🔗 Copy share link',2000); }
+    catch(e) { prompt('Copy this link:',getShareLink()); }
   }
 
-  // ── UTILS ──────────────────────────────────────────────────────────────────
-  function esc(s) {
-    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-  }
-  function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); }
-  function rankSymbol(r) { return r === 1 ? '🥇' : r === 2 ? '🥈' : r === 3 ? '🥉' : r; }
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function escapeRe(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+  function rankSymbol(r){return r===1?'🥇':r===2?'🥈':r===3?'🥉':r;}
 
-  // ── GO ─────────────────────────────────────────────────────────────────────
   init();
 </script>
 </body>
